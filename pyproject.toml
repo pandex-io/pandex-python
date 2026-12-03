@@ -9,7 +9,7 @@ description = "Python client for Pandex: official law and case law from 25 count
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Pandex", email = "vasco@pandex.io" }]
 keywords = ["law", "legal", "case law", "legislation", "api", "ai agents", "rag", "eur-lex", "ecli"]
 classifiers = [
