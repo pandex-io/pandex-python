@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pandex"
+version = "0.1.0"
+description = "Python client for Pandex: official law and case law from 25 countries and the EU, for AI agents and apps"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Pandex", email = "vasco@pandex.io" }]
+keywords = ["law", "legal", "case law", "legislation", "api", "ai agents", "rag", "eur-lex", "ecli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Legal Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = ["httpx>=0.24"]
+
+[project.urls]
+Homepage = "https://www.pandex.io"
+Documentation = "https://docs.pandex.io"
+Repository = "https://github.com/pandex-io/pandex-python"
+"API reference" = "https://api.pandex.io/openapi.json"
+"Free key" = "https://www.pandex.io/key"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pandex"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
